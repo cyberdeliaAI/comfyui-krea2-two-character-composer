@@ -356,7 +356,7 @@ These are not GPU inference tests. Image quality still needs checking in ComfyUI
 
 ## Credits and license
 
-MIT license, © 2026 Wilfred Helmig.
+MIT license, © 2026 Cyberdelia.
 
 The regional attention engine in `engine/` is derived from
 [ComfyUI-Krea2-Regional](https://github.com/januspluto/ComfyUI-Krea2-Regional) by januspluto (MIT).
